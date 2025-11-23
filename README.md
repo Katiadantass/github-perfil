@@ -1,16 +1,61 @@
-# React + Vite
+# 🐱 Perfil Fetcher - GitHub
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## 📎 Sumário
 
-Currently, two official plugins are available:
+• [📌 Resumo do Projeto](#-resumo-do-projeto)  
+• [⭐ Desafio](#-desafio)  
+• [📂 Funcionalidades](#-funcionalidades)  
+• [✔️ Tecnologias Utilizadas](#️-tecnologias-utilizadas)  
+• [💻 Demonstração](#-demonstração)  
+• [🙋 Autora](#-autora)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 📌 Resumo do Projeto
 
-## React Compiler
+O **Perfil Fetcher** é um projeto desenvolvido como atividade do **Módulo 28** do curso Full Stack Python da EBAC.  
+O objetivo é criar uma página que busque informações públicas do perfil do GitHub (imagem e nome de usuário) e liste os repositórios públicos do usuário pesquisado, exibindo nome, linguagem e link para o repositório.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## ⭐ Desafio
 
-## Expanding the ESLint configuration
+• Fazer requisições assíncronas à API pública do GitHub (Fetch). 
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+• Listar repositórios públicos do usuário pesquisado com nome, linguagem e link.  
+
+• Tratar carregamento e erros da requisição.  
+
+• Manter layout responsivo (3 colunas em telas maiores). 
+
+• Permitir que o usuário pesquise por nome de usuário GitHub dinamicamente.
+
+
+## 📂 Funcionalidades
+
+✔️ Exibe foto de perfil do GitHub.  
+
+✔️ Mostra o nome de usuário pesquisado.  
+
+✔️ Lista repositórios públicos (Nome, Linguagem, link “Visitar no GitHub”). 
+
+✔️ Indica quando os dados estão carregando e mostra mensagens de erro.  
+
+✔️ Busca é dinâmica — ao clicar em "Buscar", o app faz requisição e atualiza a lista.
+
+## ✔️ Tecnologias Utilizadas
+
+• React (Vite)  
+
+• Fetch API (JavaScript) 
+
+• CSS Modules  
+
+• Git / GitHub
+
+## 💻 Demonstração
+
+1. Rode `npm install`
+3. Rode `npm run dev`
+5. Abra `http://localhost:5173/` e digite um nome de usuário GitHub (ex.: `octocat`) e clique em **Buscar**.  
+6. A lista de repositórios será exibida em cards (3 por linha em telas grandes).
+
+## 🙋 Autora
+
+[Kátia Dantas](https://github.com/Katiadantass)
