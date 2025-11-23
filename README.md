@@ -35,7 +35,7 @@ O objetivo é criar uma página que busque informações públicas do perfil do 
 
 ✔️ Lista repositórios públicos (Nome, Linguagem, link “Visitar no GitHub”). 
 
-✔️ Indica quando os dados estão carregando e mostra mensagens de erro.  
+✔️ Indica quando os dados estão carregando.  
 
 ✔️ Busca é dinâmica — ao clicar em "Buscar", o app faz requisição e atualiza a lista.
 
